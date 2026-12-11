@@ -50,7 +50,7 @@ export const projects = [
   {
     id: 1,
     visualClass: 'one',
-    image: '/public/images/Aditi.png',
+    image: '/images/Aditi.png',
     tags: ['React', 'TailwindCss'],
     title: 'Aditi-Boutique',
     description: 'An Online platform for boutique that helps to sell clothes online',
@@ -68,7 +68,7 @@ export const projects = [
   {
     id: 3,
     visualClass: 'three',
-    image: '/public/images/ice.png',
+    image: '/images/ice.png',
     tags: ['React', 'Bootstrap', 'E-Commerce'],
     title: 'E-commerce UI',
     description: 'Clean storefront interface designed to improve product discovery and trust.',
